@@ -5,5 +5,9 @@
   "boards": [
     "lilygo/t-lora-pager"
   ],
-  "upstream": "https://github.com/Xinyuan-LilyGO/LilyGoLib/blob/9ebd8096a10a149374b90bf933460b3a6a5e940d/examples/helloworld/helloworld.ino"
+  "upstream": "https://github.com/Xinyuan-LilyGO/LilyGoLib/blob/9ebd8096a10a149374b90bf933460b3a6a5e940d/examples/helloworld/helloworld.ino",
+  "tags": [
+    "example"
+  ],
+  "author_id": "lilygo"
 }

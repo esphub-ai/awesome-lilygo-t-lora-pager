@@ -5,6 +5,7 @@
 extern "C" void app_main(void)
 {
     ESP_ERROR_CHECK(eh_agent_start());
+    ESP_ERROR_CHECK(eh_manage_wifi());
     example_output(GPIO_NUM_21, 1); // Deselect SD, radio and NFC on the shared bus.
     example_output(GPIO_NUM_36, 1);
     example_output(GPIO_NUM_39, 1);

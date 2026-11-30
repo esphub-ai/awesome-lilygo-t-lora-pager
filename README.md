@@ -7,11 +7,12 @@ EspHub firmware projects for the [LILYGO T-LoRa-Pager](https://lilygo.cc/product
 
 Every project links `eh_agent` via CMake `FetchContent` at the tag pinned in `sdk.version` and publishes OTA-ready `app.bin` releases to [EspHub](https://esphub.ai) through the `/v1/projects` API.
 
-## Projects
+## Projects (0)
+
+No native ESP-IDF projects yet. Arduino and UiFlow example ports are not carried in this repository; projects added here are native ESP-IDF apps that pull upstream code through FetchContent with minimal patches.
 
 | Project | Description | EspHub Project ID |
 |---|---|---|
-| [`hello-display`](projects/hello-display) | Draw three color bands and “EspHub” on the 222 × 480 ST7796 display | `9e5e2c3a-5c9b-4a45-806a-fb5d7c706fdb` |
 
 ## Layout
 
@@ -37,7 +38,7 @@ awesome-lilygo-t-lora-pager/
 With ESP-IDF v5.5.4 sourced (or inside `espressif/idf:v5.5.4`):
 
 ```bash
-python3 scripts/build.py --board lilygo/t-lora-pager --project hello-display --version 0.1.0 --out dist
+python3 scripts/build.py --board lilygo/t-lora-pager --project <slug> --version 0.1.0 --out dist
 python3 scripts/build.py --board lilygo/t-lora-pager --all --version 0.1.0 --out dist
 ```
 
